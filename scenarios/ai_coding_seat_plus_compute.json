@@ -1,0 +1,103 @@
+{
+  "name": "AI Coding: Seat + Compute",
+  "description": "Coding assistant sold per developer seat with a per-seat token allowance. Agentic usage from power users drives volume well past the pool. Inference is bought from third-party model APIs at frontier list rates, with a share routed to a small model.",
+  "unit_label": "M tokens",
+  "deal": {
+    "base_platform_fee_monthly": 2500,
+    "committed_seats": 400,
+    "list_seat_price_monthly": 40,
+    "included_monthly_units": 2.5,
+    "included_units_basis": "per_seat",
+    "actual_monthly_units": 2800,
+    "overage_unit_price": 5.0,
+    "overage_multiplier": 1.25,
+    "enterprise_addon_monthly": 3000,
+    "contract_discount_pct": 0.22,
+    "discount_applies_to_overage": false,
+    "discount_applies_to_addons": false,
+    "contract_term_months": 12
+  },
+  "costs": {
+    "input_token_share": 0.85,
+    "output_token_share": 0.15,
+    "input_cost_per_unit": 2.0,
+    "output_cost_per_unit": 10.0,
+    "prompt_cache_hit_rate": 0.8,
+    "cache_discount_pct": 0.95,
+    "fixed_infra_overhead_monthly": 1500,
+    "support_and_se_pct_of_acv": 0.04,
+    "onboarding_cost_one_time": 15000,
+    "small_model_route_pct": 0.2,
+    "small_input_cost_per_unit": 0.1,
+    "small_output_cost_per_unit": 0.5
+  },
+  "cohort": {
+    "cac": 250000,
+    "annual_seat_expansion_pct": 0.3,
+    "annual_usage_growth_pct": 0.8,
+    "annual_logo_churn_pct": 0.1,
+    "annual_price_uplift_pct": 0.03,
+    "inference_cost_deflation_pct": 0.3
+  },
+  "story": "Power users scale token usage while seats stay flat. The 22% discount is above the 20% standard limit. Overage is priced below the overage floor, so margin stays under target as the account grows.",
+  "commit": {
+    "annual_commit": 90000,
+    "list_rate_per_unit": 6.25,
+    "commit_discount_pct": 0.15,
+    "starting_monthly_units": 900,
+    "monthly_usage_growth_pct": 0.06,
+    "term_months": 12,
+    "true_up_rate": "list",
+    "rollover_pct": 0.0
+  },
+  "ramp": {
+    "seat_ramp_pct": [
+      0.6,
+      0.85,
+      1.0
+    ],
+    "list_price_uplift_pct": 0.07,
+    "price_lock": true
+  },
+  "packaging": [
+    {
+      "name": "Team",
+      "price_basis": "per_seat",
+      "monthly_price": 24,
+      "included_units": 1.0,
+      "overage_rate": 6.25,
+      "fence": "Per-user usage caps, no SSO, self-serve billing",
+      "features": [
+        "Core agent",
+        "Usage dashboard"
+      ]
+    },
+    {
+      "name": "Business",
+      "price_basis": "per_seat",
+      "monthly_price": 40,
+      "included_units": 2.5,
+      "overage_rate": 6.25,
+      "fence": "SSO and pooled usage, which procurement requires above about 50 seats",
+      "features": [
+        "SSO",
+        "Pooled usage",
+        "Admin controls"
+      ]
+    },
+    {
+      "name": "Enterprise",
+      "price_basis": "per_seat",
+      "monthly_price": 60,
+      "included_units": 4.0,
+      "overage_rate": 6.25,
+      "fence": "SCIM, audit logs, data residency; required by security review",
+      "features": [
+        "SCIM",
+        "Audit logs",
+        "Data residency",
+        "VPC add-on eligible"
+      ]
+    }
+  ]
+}

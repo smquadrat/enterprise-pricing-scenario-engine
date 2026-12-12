@@ -1,0 +1,100 @@
+{
+  "name": "Enterprise API Commit",
+  "description": "Model provider sells a prepaid monthly spend commitment with a pooled token allowance, dedicated capacity and overage billed above the commit rate. Serving cost reflects owned GPU capacity rather than API list prices.",
+  "unit_label": "M tokens",
+  "deal": {
+    "base_platform_fee_monthly": 120000,
+    "committed_seats": 0,
+    "list_seat_price_monthly": 0,
+    "included_monthly_units": 40000,
+    "included_units_basis": "pooled",
+    "actual_monthly_units": 46000,
+    "overage_unit_price": 3.0,
+    "overage_multiplier": 1.25,
+    "enterprise_addon_monthly": 15000,
+    "contract_discount_pct": 0.25,
+    "discount_applies_to_overage": false,
+    "discount_applies_to_addons": false,
+    "contract_term_months": 24
+  },
+  "costs": {
+    "input_token_share": 0.85,
+    "output_token_share": 0.15,
+    "input_cost_per_unit": 0.4,
+    "output_cost_per_unit": 2.0,
+    "prompt_cache_hit_rate": 0.4,
+    "cache_discount_pct": 0.75,
+    "fixed_infra_overhead_monthly": 6000,
+    "support_and_se_pct_of_acv": 0.03,
+    "onboarding_cost_one_time": 40000,
+    "small_model_route_pct": 0.0,
+    "small_input_cost_per_unit": 0.04,
+    "small_output_cost_per_unit": 0.2
+  },
+  "cohort": {
+    "cac": 900000,
+    "annual_seat_expansion_pct": 0.0,
+    "annual_usage_growth_pct": 0.4,
+    "annual_logo_churn_pct": 0.05,
+    "annual_price_uplift_pct": 0.0,
+    "inference_cost_deflation_pct": 0.35
+  },
+  "story": "Serving cost is low. A 25% commit discount and a 40B-token pool still leave margin at 71.6%. Usage above the pool is priced well above cost, so the fix is a smaller pool, which raises the effective commit rate.",
+  "commit": {
+    "annual_commit": 1440000,
+    "list_rate_per_unit": 4.0,
+    "commit_discount_pct": 0.25,
+    "starting_monthly_units": 34000,
+    "monthly_usage_growth_pct": 0.03,
+    "term_months": 24,
+    "true_up_rate": "commit",
+    "rollover_pct": 0.25
+  },
+  "ramp": {
+    "seat_ramp_pct": [
+      0.7,
+      1.0
+    ],
+    "list_price_uplift_pct": 0.0,
+    "price_lock": true
+  },
+  "packaging": [
+    {
+      "name": "Pay-as-you-go",
+      "price_basis": "per_contract",
+      "monthly_price": 0,
+      "included_units": 0,
+      "overage_rate": 4.0,
+      "fence": "No commitment; shared capacity and standard rate limits",
+      "features": [
+        "Self-serve",
+        "Standard rate limits"
+      ]
+    },
+    {
+      "name": "Scale commit",
+      "price_basis": "per_contract",
+      "monthly_price": 25000,
+      "included_units": 7000,
+      "overage_rate": 4.0,
+      "fence": "12-month commit buys a lower rate and higher rate limits",
+      "features": [
+        "Volume rate",
+        "Priority support"
+      ]
+    },
+    {
+      "name": "Enterprise commit",
+      "price_basis": "per_contract",
+      "monthly_price": 120000,
+      "included_units": 40000,
+      "overage_rate": 3.75,
+      "fence": "Multi-year commit buys dedicated capacity and the lowest rate",
+      "features": [
+        "Dedicated capacity",
+        "Zero data retention",
+        "Custom rate limits"
+      ]
+    }
+  ]
+}

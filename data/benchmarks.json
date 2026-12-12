@@ -1,0 +1,84 @@
+{
+  "checked_on": "2026-12-06",
+  "note": "Public list prices only. Enterprise contracts are negotiated below list. Verify before citing.",
+  "seat_products": [
+    {
+      "product": "Cursor Teams, Standard seat",
+      "price_monthly": 32,
+      "billing": "per user, annual",
+      "usage": "First-party and third-party API usage pools; on-demand beyond pool",
+      "source": "https://cursor.com/blog/teams-pricing-june-2026"
+    },
+    {
+      "product": "Cursor Teams, Premium seat",
+      "price_monthly": 96,
+      "billing": "per user, annual",
+      "usage": "5x the included usage of a Standard seat",
+      "source": "https://cursor.com/blog/teams-pricing-june-2026"
+    },
+    {
+      "product": "GitHub Copilot Business",
+      "price_monthly": 19,
+      "billing": "per user",
+      "usage": "1,900 AI credits per user, pooled",
+      "source": "https://docs.github.com/en/copilot/concepts/billing/organizations-and-enterprises"
+    },
+    {
+      "product": "GitHub Copilot Enterprise",
+      "price_monthly": 39,
+      "billing": "per user",
+      "usage": "3,900 AI credits per user, pooled",
+      "source": "https://docs.github.com/en/copilot/concepts/billing/organizations-and-enterprises"
+    }
+  ],
+  "model_apis": [
+    {
+      "model": "Claude Opus 5.5",
+      "tier": "frontier",
+      "input": 4.0,
+      "output": 20.0,
+      "cache_read_multiplier": 0.05,
+      "source": "https://platform.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "tier": "frontier",
+      "input": 2.0,
+      "output": 10.0,
+      "cache_read_multiplier": 0.05,
+      "source": "https://platform.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "model": "Claude Haiku 5.5 (prompts up to 100K)",
+      "tier": "small",
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read_multiplier": 0.1,
+      "source": "https://platform.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "model": "OpenAI gpt-6.2-astra",
+      "tier": "frontier",
+      "input": 8.0,
+      "output": 40.0,
+      "cache_read_multiplier": 0.05,
+      "source": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "model": "OpenAI gpt-6.2-sol",
+      "tier": "frontier",
+      "input": 2.0,
+      "output": 10.0,
+      "cache_read_multiplier": 0.05,
+      "source": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "model": "OpenAI gpt-6-luna",
+      "tier": "small",
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read_multiplier": 0.1,
+      "source": "https://developers.openai.com/api/docs/pricing"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": "Applied AI: Vertical SaaS",
+  "description": "Domain workflow product for legal and financial teams priced on premium seats. Usage per seat is moderate and predictable; inference runs on a top-tier model with a share routed to a small model.",
+  "unit_label": "M tokens",
+  "deal": {
+    "base_platform_fee_monthly": 6000,
+    "committed_seats": 150,
+    "list_seat_price_monthly": 180,
+    "included_monthly_units": 4.0,
+    "included_units_basis": "per_seat",
+    "actual_monthly_units": 650,
+    "overage_unit_price": 16.0,
+    "overage_multiplier": 1.25,
+    "enterprise_addon_monthly": 4000,
+    "contract_discount_pct": 0.15,
+    "discount_applies_to_overage": false,
+    "discount_applies_to_addons": false,
+    "contract_term_months": 36
+  },
+  "costs": {
+    "input_token_share": 0.85,
+    "output_token_share": 0.15,
+    "input_cost_per_unit": 4.0,
+    "output_cost_per_unit": 20.0,
+    "prompt_cache_hit_rate": 0.5,
+    "cache_discount_pct": 0.95,
+    "fixed_infra_overhead_monthly": 2000,
+    "support_and_se_pct_of_acv": 0.06,
+    "onboarding_cost_one_time": 45000,
+    "small_model_route_pct": 0.25,
+    "small_input_cost_per_unit": 0.1,
+    "small_output_cost_per_unit": 0.5
+  },
+  "cohort": {
+    "cac": 260000,
+    "annual_seat_expansion_pct": 0.25,
+    "annual_usage_growth_pct": 0.35,
+    "annual_logo_churn_pct": 0.08,
+    "annual_price_uplift_pct": 0.05,
+    "inference_cost_deflation_pct": 0.3
+  },
+  "story": "Premium seats with moderate, predictable usage. The deal clears all four rules. The discount is inside the standard limit and the overage rate is above the overage floor.",
+  "commit": {
+    "annual_commit": 60000,
+    "list_rate_per_unit": 20.0,
+    "commit_discount_pct": 0.1,
+    "starting_monthly_units": 220,
+    "monthly_usage_growth_pct": 0.01,
+    "term_months": 36,
+    "true_up_rate": "list",
+    "rollover_pct": 0.0
+  },
+  "ramp": {
+    "seat_ramp_pct": [
+      0.5,
+      0.8,
+      1.0
+    ],
+    "list_price_uplift_pct": 0.05,
+    "price_lock": true
+  },
+  "packaging": [
+    {
+      "name": "Professional",
+      "price_basis": "per_seat",
+      "monthly_price": 120,
+      "included_units": 1.5,
+      "overage_rate": 20.0,
+      "fence": "Single practice area, standard templates",
+      "features": [
+        "Drafting",
+        "Research"
+      ]
+    },
+    {
+      "name": "Enterprise",
+      "price_basis": "per_seat",
+      "monthly_price": 180,
+      "included_units": 4.0,
+      "overage_rate": 20.0,
+      "fence": "Firm-wide knowledge base and SSO",
+      "features": [
+        "Knowledge base",
+        "SSO",
+        "Matter workspaces"
+      ]
+    },
+    {
+      "name": "Enterprise Plus",
+      "price_basis": "per_seat",
+      "monthly_price": 260,
+      "included_units": 6.0,
+      "overage_rate": 20.0,
+      "fence": "Dedicated deployment and custom workflows",
+      "features": [
+        "Dedicated VPC",
+        "Custom workflows",
+        "Audit logs"
+      ]
+    }
+  ]
+}
