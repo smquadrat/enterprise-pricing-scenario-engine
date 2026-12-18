@@ -21,7 +21,7 @@ hybrid contracts. The sample deals in the app are synthetic.
 ## The problem
 
 Per-seat revenue is fixed and discounted at signature. Inference cost scales with usage. Usage
-concentrates in a minority of heavy users. The engine reports which of three margin profiles
+concentrates in a minority of heavy users. The model reports which of three margin profiles
 applies to each deal:
 
 - **Per-seat pricing only:** gross margin declines linearly with usage and can turn negative.
@@ -33,8 +33,8 @@ applies to each deal:
 
 On 2,430 synthetic deals, approval by discount authority alone passed deals that missed the 75%
 margin target 43.7% of the time. Capping the discount fixed 11.6% of the deals outside policy; the
-engine's recommended changes fixed 83.3%. Every remaining case was a CAC payback breach, which the
-recommended changes do not target. The cost is price: the median net price rose 13.4% under the engine's
+model's recommended changes fixed 83.3%. Every remaining case was a CAC payback breach, which the
+recommended changes do not target. The cost is price: the median net price rose 13.4% under the model's
 changes. Win rate is not modeled.
 
 ## Changes to the approval process
@@ -53,7 +53,7 @@ in the same review.
 - **Win rate.** Higher seat prices may exceed public competitor list prices. Position the price on
   included usage and enterprise controls. Keep a lower tier without pooled usage.
 - **Overage resistance.** Buyers resist uncapped bills. Offer prepaid usage credits at a discount
-  to the overage price; the engine shows the margin cost and the expected breakage.
+  to the overage price; the model shows the margin cost and the expected breakage.
 - **Declining inference cost.** Model prices fall each year. Multi-year overage rate locks give
   that saving to the vendor; expect buyers to ask for step-downs at renewal.
 

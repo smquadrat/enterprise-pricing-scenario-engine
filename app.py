@@ -1,4 +1,4 @@
-"""Enterprise Pricing Scenario Engine: Streamlit front end.
+"""Inference-Cost Pricing Model for AI Deals: Streamlit front end.
 
 All numbers come from model/. The UI holds no state beyond widget values.
 """
@@ -69,7 +69,7 @@ APPROVER_SHORT = {
 }
 SLATE_SCALE = [[0.0, "#F8FAFC"], [0.35, "#CBD5E1"], [0.7, "#64748B"], [1.0, "#0F172A"]]
 
-st.set_page_config(page_title="Enterprise Pricing Scenario Engine", layout="wide")
+st.set_page_config(page_title="Inference-Cost Pricing Model for AI Deals", layout="wide")
 
 st.markdown(
     f"""
@@ -324,7 +324,7 @@ pricing = econ.pricing
 # --------------------------------------------------------------------------
 
 st.markdown(
-    f"<h1 style='margin-bottom:0'>Enterprise Pricing Scenario Engine</h1>"
+    f"<h1 style='margin-bottom:0'>Inference-Cost Pricing Model for AI Deals</h1>"
     f"<div class='subtle' style='margin:6px 0 14px 0'>{preset_name} (synthetic deal) &nbsp;&middot;&nbsp; "
     f"{pill(result.status)} &nbsp; <span style='color:{SLATE}'>{result.approver}</span></div>",
     unsafe_allow_html=True,

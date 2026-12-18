@@ -1,4 +1,4 @@
-"""Enterprise pricing scenario engine: pricing, unit economics and sensitivity."""
+"""Inference-cost pricing model for AI deals: pricing, unit economics and sensitivity."""
 
 from model.commit import CommitResult, CommitTerms, simulate_commit_drawdown
 from model.economics import (

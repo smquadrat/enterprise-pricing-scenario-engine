@@ -104,7 +104,7 @@ def coding_facts() -> dict[str, object]:
 
 def overview() -> str:
     body: list[str] = []
-    body.append(text(48, 54, "ENTERPRISE PRICING SCENARIO ENGINE", size=13, color=MUTED, weight=600, spacing=1.6))
+    body.append(text(48, 54, "INFERENCE-COST PRICING MODEL", size=13, color=MUTED, weight=600, spacing=1.6))
     body.append(text(48, 98, "Inference cost on the quote, before approval.", size=32, color=INK, weight=700))
 
     top, h = 150, 380
@@ -127,7 +127,7 @@ def overview() -> str:
 
     # Zone B: the engine
     ex, ew = 392, 416
-    body.append(text(ex, top, "THE ENGINE", size=12, color=MUTED, weight=600, spacing=1.4))
+    body.append(text(ex, top, "THE MODEL", size=12, color=MUTED, weight=600, spacing=1.4))
     body.append(rect(ex, top + 20, ew, h - 10, fill=SURFACE, stroke=MID, r=12, sw=1.5))
     chips = ["Deal terms", "Usage forecast", "Model costs"]
     for i, c in enumerate(chips):

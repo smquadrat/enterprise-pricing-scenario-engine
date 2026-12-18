@@ -1,4 +1,4 @@
-# Enterprise pricing scenario engine
+# Pricing inference cost into AI deals before approval
 
 I built a deal-desk pricing model in Python that adds inference cost to AI software deals before
 they go for approval. It works out gross margin at forecast usage and at up to four times forecast,
@@ -11,17 +11,20 @@ authority and fix an over-limit deal by pulling the discount back. On 2,430 synt
 
 - **43.7% of the deals the discount rule approved missed the 75% margin target** (29.6% to 57.2%
   across the three deal types), rising to 50.8% when usage doubled.
-- **Capping the discount fixed 11.6% of the deals outside policy. The engine's changes fixed
+- **Capping the discount fixed 11.6% of the deals outside policy. The model's changes fixed
   83.3%.** Every deal it left open was a CAC payback breach, which its changes do not target.
 - The discount rule rarely approved a deal below the 65% margin floor: 0.6% (2.7% when usage
   doubled).
-- The engine's changes raised the median net price by 13.4% (9.3% to 19.4% by deal type). I did
+- The model's changes raised the median net price by 13.4% (9.3% to 19.4% by deal type). I did
   not model the effect on win rate.
 
 The deals and policy thresholds are synthetic. Model and product prices come from public list pages,
 checked on 6 Dec 2026. See [Limitations](#limitations) before reading anything into the figures.
 
-![Overview: deal terms and usage go in; the engine prices and tests the deal; each deal leaves with an approver and proposed changes](docs/diagrams/overview.png)
+The deal-desk example in my essay [Cheap tokens change who wins](https://sebastianquadrat.com/writing/cheap-tokens-change-who-wins/)
+comes from this model. [A short summary of the model](https://sebastianquadrat.com/work/#pricing) is on my website.
+
+![Overview: deal terms and usage go in, the model prices and tests the deal and each deal leaves with an approver and proposed changes](docs/diagrams/overview.png)
 
 ## What it does
 
@@ -38,7 +41,7 @@ checked on 6 Dec 2026. See [Limitations](#limitations) before reading anything i
 
 The grid crosses the three sample deals with nine discounts (0% to 40%), six usage levels (0.5x to
 4x the included allowance), five overage prices (0.6x to 1.5x the floor) and three terms. Each deal
-is scored twice, once under the discount rule and once under the engine. Both outcomes are judged
+is scored twice, once under the discount rule and once under the model. Both outcomes are judged
 by the same four rules. `python scripts/compare_rules.py` prints the table and
 `tests/test_comparison.py` pins the figures quoted above.
 
@@ -58,7 +61,7 @@ A few decisions behind the design:
 - **Four rules.** Margin and discount are what most deal desks check already. I added CAC payback
   because a margin-compliant deal can still take years to earn back what it cost to win. I added
   the overage floor because it catches a margin problem that a discount change cannot fix.
-- **Changes in negotiating order.** The engine first pulls the discount back to the standard limit,
+- **Changes in negotiating order.** The model first pulls the discount back to the standard limit,
   because that is the rep's own concession. Next it raises overage to the floor, then raises the
   seat price. For a usage commitment with no seats it shrinks the included pool instead. This is a
   fixed sequence with rounding. It does not search for the smallest possible change.

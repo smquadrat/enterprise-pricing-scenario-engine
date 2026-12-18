@@ -1,5 +1,5 @@
 [project]
-name = "enterprise-pricing-scenario-engine"
+name = "inference-cost-pricing-model"
 version = "3.0.0"
 requires-python = ">=3.11"
 
